@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "day": 39,
-  "kasseCP": 0,
+  "day": 40,
+  "kasseCP": 5000,
   "theme": "dark",
   "chars": [
     {
@@ -55,25 +55,25 @@
       "location": "Gartenbereich",
       "jobs": [
         {
-          "id": "c2axh02",
-          "start": 30,
+          "id": "ramvxd3",
+          "start": 40,
           "notified": false,
           "kind": "harvest",
           "order": "Harvest",
           "qty": 1,
-          "end": 40,
+          "end": 50,
           "mix": false,
-          "title": "Potion of Healing",
-          "dice": "1W4",
-          "cooldown": 0,
+          "title": "Potion of Greater Healing",
+          "dice": "1W2",
+          "cooldown": 10,
           "parts": [
             {
-              "title": "Potion of Healing",
-              "dice": "1W4",
-              "unitCP": 5000
+              "title": "Potion of Greater Healing",
+              "dice": "1W2",
+              "unitCP": 0
             }
           ],
-          "info": "Einfach · Gewöhnliche Heilkräuter · 2W4+2 HP"
+          "info": "Mittel · Konzentrierte Meisterwurz · 4W4+4 HP"
         }
       ],
       "cooldownUntil": 0,
@@ -89,25 +89,25 @@
       "location": "Gartenbereich",
       "jobs": [
         {
-          "id": "jstss7r",
-          "start": 30,
+          "id": "aox29f0",
+          "start": 40,
           "notified": false,
           "kind": "harvest",
           "order": "Harvest",
           "qty": 1,
-          "end": 40,
+          "end": 50,
           "mix": false,
-          "title": "Potion of Healing",
-          "dice": "1W4",
-          "cooldown": 0,
+          "title": "Potion of Greater Healing",
+          "dice": "1W2",
+          "cooldown": 10,
           "parts": [
             {
-              "title": "Potion of Healing",
-              "dice": "1W4",
-              "unitCP": 5000
+              "title": "Potion of Greater Healing",
+              "dice": "1W2",
+              "unitCP": 0
             }
           ],
-          "info": "Einfach · Gewöhnliche Heilkräuter · 2W4+2 HP"
+          "info": "Mittel · Konzentrierte Meisterwurz · 4W4+4 HP"
         }
       ],
       "cooldownUntil": 0,
@@ -122,7 +122,36 @@
       "owner": "vyrraks",
       "hirelings": "Am & Boss Eisenschlag · Elaynie Fadenglanz",
       "location": "Nebengebäude EG",
-      "jobs": [],
+      "jobs": [
+        {
+          "id": "s7gzl0o",
+          "start": 40,
+          "notified": false,
+          "kind": "craft",
+          "order": "Craft",
+          "title": "Blendpfeile (5 Stk.)",
+          "qty": 5,
+          "unitCP": 300,
+          "matCP": 750,
+          "paid": true,
+          "end": 45,
+          "hireling": "Am & Boss · Tinker's Tools"
+        },
+        {
+          "id": "fvwpekf",
+          "start": 45,
+          "notified": false,
+          "kind": "craft",
+          "order": "Craft",
+          "title": "Feuerpfeile (10 Stk.)",
+          "qty": 5,
+          "unitCP": 300,
+          "matCP": 750,
+          "paid": true,
+          "end": 50,
+          "hireling": "Am & Boss · Tinker's Tools"
+        }
+      ],
       "cooldownUntil": 0,
       "notes": ""
     },
@@ -136,23 +165,16 @@
       "location": "Nebengebäude EG",
       "jobs": [
         {
-          "id": "1umhwdf",
-          "start": 30,
+          "id": "lu1lcrp",
+          "start": 40,
           "notified": false,
-          "kind": "sell",
+          "kind": "buy",
           "order": "Trade",
-          "title": "Verkauf: Trade Goods ×1",
+          "title": "Trade Goods",
           "qty": 1,
-          "payoutCP": 55000,
-          "items": [
-            {
-              "id": "xa568t9",
-              "name": "Trade Goods",
-              "qty": 1,
-              "unitCP": 50000
-            }
-          ],
-          "end": 40,
+          "matCP": 50000,
+          "paid": true,
+          "end": 50,
           "hireling": "Meister Orlin"
         }
       ],
@@ -161,34 +183,127 @@
     }
   ],
   "charms": {
-    "sanctuary": {},
-    "arcane_study": {}
+    "sanctuary": {
+      "kaelan": 50
+    },
+    "arcane_study": {
+      "kaelan": 50
+    }
   },
   "siegel": {
-    "lastUsed": null
+    "lastUsed": 40
   },
-  "lager": [
-    {
-      "id": "gwais4r",
-      "name": "Bolts (20 Stk.)",
-      "qty": 5,
-      "unitCP": 100
-    },
-    {
-      "id": "7r3u8cw",
-      "name": "Basic Poison",
-      "qty": 3,
-      "unitCP": 10000
-    },
-    {
-      "id": "ptbtesj",
-      "name": "Potion of Healing",
-      "qty": 3,
-      "unitCP": 5000
-    }
-  ],
+  "lager": [],
   "lastEvent": null,
   "log": [
+    {
+      "day": 40,
+      "text": "Arcane Study Charm für Kaelan (bis Tag 50)."
+    },
+    {
+      "day": 40,
+      "text": "Sanctuary Charm für Kaelan (bis Tag 50)."
+    },
+    {
+      "day": 40,
+      "text": "Order (Harvest) · Garden 1: Potion of Greater Healing – fertig an Tag 50."
+    },
+    {
+      "day": 40,
+      "text": "Garden 1: Auftrag „Potion of Healing“ abgebrochen."
+    },
+    {
+      "day": 40,
+      "text": "Order (Harvest) · Garden 2: Potion of Greater Healing – fertig an Tag 50."
+    },
+    {
+      "day": 40,
+      "text": "Order (Harvest) · Garden 1: Potion of Healing – fertig an Tag 50."
+    },
+    {
+      "day": 40,
+      "text": "Order (Trade) · Storehouse: Trade Goods – fertig an Tag 50, Kosten 500 GP."
+    },
+    {
+      "day": 40,
+      "text": "Kasse +15 GP."
+    },
+    {
+      "day": 40,
+      "text": "Order (Craft) · Workshop: Feuerpfeile (10 Stk.) ×5 – fertig an Tag 50, Kosten 7 GP 5 SP."
+    },
+    {
+      "day": 40,
+      "text": "Order (Craft) · Workshop: Blendpfeile (5 Stk.) ×5 – fertig an Tag 45, Kosten 7 GP 5 SP."
+    },
+    {
+      "day": 40,
+      "text": "Workshop: Auftrag „Feuerpfeile (10 Stk.)“ abgebrochen (Kosten erstattet)."
+    },
+    {
+      "day": 40,
+      "text": "Workshop: Auftrag „Feuerpfeile (10 Stk.)“ abgebrochen (Kosten erstattet)."
+    },
+    {
+      "day": 40,
+      "text": "Workshop: Auftrag „Feuerpfeile (10 Stk.)“ abgebrochen (Kosten erstattet)."
+    },
+    {
+      "day": 40,
+      "text": "Workshop: Auftrag „Feuerpfeile (10 Stk.)“ abgebrochen (Kosten erstattet)."
+    },
+    {
+      "day": 40,
+      "text": "Workshop: Auftrag „Feuerpfeile (10 Stk.)“ abgebrochen (Kosten erstattet)."
+    },
+    {
+      "day": 40,
+      "text": "Order (Craft) · Workshop: Feuerpfeile (10 Stk.) – fertig an Tag 45, Kosten 1 GP 5 SP."
+    },
+    {
+      "day": 40,
+      "text": "Order (Craft) · Workshop: Feuerpfeile (10 Stk.) – fertig an Tag 44, Kosten 1 GP 5 SP."
+    },
+    {
+      "day": 40,
+      "text": "Order (Craft) · Workshop: Feuerpfeile (10 Stk.) – fertig an Tag 43, Kosten 1 GP 5 SP."
+    },
+    {
+      "day": 40,
+      "text": "Order (Craft) · Workshop: Feuerpfeile (10 Stk.) – fertig an Tag 42, Kosten 1 GP 5 SP."
+    },
+    {
+      "day": 40,
+      "text": "Order (Craft) · Workshop: Feuerpfeile (10 Stk.) – fertig an Tag 41, Kosten 1 GP 5 SP."
+    },
+    {
+      "day": 40,
+      "text": "Siegelring benutzt – Portal zum Anwesen geöffnet."
+    },
+    {
+      "day": 40,
+      "text": "Storehouse: Verkauf abgeschlossen: +550 GP in die Kasse."
+    },
+    {
+      "day": 40,
+      "text": "Garden 2: Ernte: 1W4 = 1 → 1× Potion of Healing."
+    },
+    {
+      "day": 40,
+      "text": "Garden 1: Ernte: 1W4 = 2 → 2× Potion of Healing."
+    },
+    {
+      "day": 40,
+      "text": "Fertig: Storehouse – Verkauf: Trade Goods ×1. Bereit zum Abschließen."
+    },
+    {
+      "day": 40,
+      "text": "Fertig: Garden 2 – Potion of Healing. Bereit zum Abschließen."
+    },
+    {
+      "day": 40,
+      "text": "Fertig: Garden 1 – Potion of Healing. Bereit zum Abschließen."
+    },
     {
       "day": 30,
       "text": "Order (Trade) · Storehouse: Verkauf: Trade Goods ×1 – fertig an Tag 40."
