@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "day": 2,
-  "kasseCP": -40000,
+  "day": 20,
+  "kasseCP": 0,
   "theme": "dark",
   "chars": [
     {
@@ -55,25 +55,25 @@
       "location": "Gartenbereich",
       "jobs": [
         {
-          "id": "l9bp54k",
-          "start": 0,
+          "id": "69q1g3c",
+          "start": 20,
           "notified": false,
           "kind": "harvest",
           "order": "Harvest",
           "qty": 1,
-          "end": 10,
+          "end": 30,
           "mix": false,
-          "title": "Potion of Healing",
+          "title": "Basic Poison",
           "dice": "1W4",
           "cooldown": 0,
           "parts": [
             {
-              "title": "Potion of Healing",
+              "title": "Basic Poison",
               "dice": "1W4",
-              "unitCP": 5000
+              "unitCP": 10000
             }
           ],
-          "info": "Einfach · Gewöhnliche Heilkräuter · 2W4+2 HP"
+          "info": "Einfach · Injury · +1W4 Gift, 1 Min."
         }
       ],
       "cooldownUntil": 0,
@@ -89,13 +89,13 @@
       "location": "Gartenbereich",
       "jobs": [
         {
-          "id": "l7dpktz",
-          "start": 0,
+          "id": "31bxamb",
+          "start": 20,
           "notified": false,
           "kind": "harvest",
           "order": "Harvest",
           "qty": 1,
-          "end": 10,
+          "end": 30,
           "mix": false,
           "title": "Potion of Healing",
           "dice": "1W4",
@@ -122,7 +122,78 @@
       "owner": "vyrraks",
       "hirelings": "Am & Boss Eisenschlag · Elaynie Fadenglanz",
       "location": "Nebengebäude EG",
-      "jobs": [],
+      "jobs": [
+        {
+          "id": "fgebmkh",
+          "start": 20,
+          "notified": false,
+          "kind": "craft",
+          "order": "Craft",
+          "title": "Bolts (20 Stk.)",
+          "qty": 1,
+          "unitCP": 100,
+          "matCP": 50,
+          "paid": true,
+          "end": 21,
+          "hireling": "Elaynie · Woodcarver's Tools"
+        },
+        {
+          "id": "0e7zj3n",
+          "start": 21,
+          "notified": false,
+          "kind": "craft",
+          "order": "Craft",
+          "title": "Arrows (20 Stk.)",
+          "qty": 1,
+          "unitCP": 100,
+          "matCP": 50,
+          "paid": true,
+          "end": 22,
+          "hireling": "Elaynie · Woodcarver's Tools"
+        },
+        {
+          "id": "ytgwzjs",
+          "start": 22,
+          "notified": false,
+          "kind": "craft",
+          "order": "Craft",
+          "title": "Arrows (20 Stk.)",
+          "qty": 1,
+          "unitCP": 100,
+          "matCP": 50,
+          "paid": true,
+          "end": 23,
+          "hireling": "Elaynie · Woodcarver's Tools"
+        },
+        {
+          "id": "ok8ng82",
+          "start": 23,
+          "notified": false,
+          "kind": "craft",
+          "order": "Craft",
+          "title": "Arrows (20 Stk.)",
+          "qty": 1,
+          "unitCP": 100,
+          "matCP": 50,
+          "paid": true,
+          "end": 24,
+          "hireling": "Elaynie · Woodcarver's Tools"
+        },
+        {
+          "id": "20bgfg5",
+          "start": 24,
+          "notified": false,
+          "kind": "craft",
+          "order": "Craft",
+          "title": "Arrows (20 Stk.)",
+          "qty": 1,
+          "unitCP": 100,
+          "matCP": 50,
+          "paid": true,
+          "end": 25,
+          "hireling": "Elaynie · Woodcarver's Tools"
+        }
+      ],
       "cooldownUntil": 0,
       "notes": ""
     },
@@ -136,29 +207,16 @@
       "location": "Nebengebäude EG",
       "jobs": [
         {
-          "id": "02pyrz4",
-          "start": 0,
-          "notified": false,
-          "kind": "buy",
-          "order": "Trade",
-          "title": "Vergoldete Blume für Zauber",
-          "qty": 1,
-          "matCP": 10000,
-          "paid": false,
-          "end": 10,
-          "hireling": "Meister Orlin"
-        },
-        {
-          "id": "0xjoelb",
-          "start": 0,
+          "id": "ummbr3u",
+          "start": 20,
           "notified": false,
           "kind": "buy",
           "order": "Trade",
           "title": "Trade Goods",
           "qty": 1,
-          "matCP": 40000,
+          "matCP": 50000,
           "paid": true,
-          "end": 10,
+          "end": 30,
           "hireling": "Meister Orlin"
         }
       ],
@@ -167,26 +225,135 @@
     }
   ],
   "charms": {
-    "sanctuary": {
-      "kaelan": 10
-    },
-    "arcane_study": {
-      "kaelan": 10
-    }
+    "sanctuary": {},
+    "arcane_study": {}
   },
   "siegel": {
     "lastUsed": null
   },
-  "lager": [
-    {
-      "id": "ra4m2vh",
-      "name": "Blendpfeile (5 Stk.)",
-      "qty": 1,
-      "unitCP": 300
-    }
-  ],
+  "lager": [],
   "lastEvent": null,
   "log": [
+    {
+      "day": 20,
+      "text": "Order (Trade) · Storehouse: Trade Goods – fertig an Tag 30, Kosten 500 GP."
+    },
+    {
+      "day": 20,
+      "text": "Kasse +284 GP."
+    },
+    {
+      "day": 20,
+      "text": "Kasse +2 GP 5 SP."
+    },
+    {
+      "day": 20,
+      "text": "Order (Craft) · Workshop: Arrows (20 Stk.) – fertig an Tag 25, Kosten 5 SP."
+    },
+    {
+      "day": 20,
+      "text": "Order (Craft) · Workshop: Arrows (20 Stk.) – fertig an Tag 24, Kosten 5 SP."
+    },
+    {
+      "day": 20,
+      "text": "Order (Craft) · Workshop: Arrows (20 Stk.) – fertig an Tag 23, Kosten 5 SP."
+    },
+    {
+      "day": 20,
+      "text": "Order (Craft) · Workshop: Arrows (20 Stk.) – fertig an Tag 22, Kosten 5 SP."
+    },
+    {
+      "day": 20,
+      "text": "Order (Craft) · Workshop: Bolts (20 Stk.) – fertig an Tag 21, Kosten 5 SP."
+    },
+    {
+      "day": 20,
+      "text": "Order (Harvest) · Garden 2: Potion of Healing – fertig an Tag 30."
+    },
+    {
+      "day": 20,
+      "text": "Order (Harvest) · Garden 1: Basic Poison – fertig an Tag 30."
+    },
+    {
+      "day": 20,
+      "text": "Kasse +176 GP."
+    },
+    {
+      "day": 20,
+      "text": "Storehouse: Verkauf abgeschlossen: +440 GP in die Kasse."
+    },
+    {
+      "day": 20,
+      "text": "Garden 1: Ernte: 1W4 = 1 → 1× Potion of Healing."
+    },
+    {
+      "day": 20,
+      "text": "Garden 2: Ernte: 1W4 = 4 → 4× Potion of Healing."
+    },
+    {
+      "day": 20,
+      "text": "Fertig: Storehouse – Verkauf: Trade Goods ×1. Bereit zum Abschließen."
+    },
+    {
+      "day": 20,
+      "text": "Fertig: Garden 2 – Potion of Healing. Bereit zum Abschließen."
+    },
+    {
+      "day": 20,
+      "text": "Fertig: Garden 1 – Potion of Healing. Bereit zum Abschließen."
+    },
+    {
+      "day": 10,
+      "text": "Order (Trade) · Storehouse: Verkauf: Trade Goods ×1 – fertig an Tag 20."
+    },
+    {
+      "day": 10,
+      "text": "Order (Harvest) · Garden 2: Potion of Healing – fertig an Tag 20."
+    },
+    {
+      "day": 10,
+      "text": "Order (Harvest) · Garden 1: Potion of Healing – fertig an Tag 20."
+    },
+    {
+      "day": 10,
+      "text": "Storehouse: Trade Goods eingetroffen: Trade Goods (400 GP)."
+    },
+    {
+      "day": 10,
+      "text": "Storehouse: Trade Goods eingetroffen: Vergoldete Blume für Zauber (100 GP)."
+    },
+    {
+      "day": 10,
+      "text": "Garden 2: Ernte: 1W4 = 1 → 1× Potion of Healing."
+    },
+    {
+      "day": 10,
+      "text": "Garden 1: Ernte: 1W4 = 2 → 2× Potion of Healing."
+    },
+    {
+      "day": 10,
+      "text": "Arcane Study Charm von Kaelan abgelaufen."
+    },
+    {
+      "day": 10,
+      "text": "Sanctuary Charm von Kaelan abgelaufen."
+    },
+    {
+      "day": 10,
+      "text": "Fertig: Storehouse – Trade Goods. Bereit zum Abschließen."
+    },
+    {
+      "day": 10,
+      "text": "Fertig: Storehouse – Vergoldete Blume für Zauber. Bereit zum Abschließen."
+    },
+    {
+      "day": 10,
+      "text": "Fertig: Garden 2 – Potion of Healing. Bereit zum Abschließen."
+    },
+    {
+      "day": 10,
+      "text": "Fertig: Garden 1 – Potion of Healing. Bereit zum Abschließen."
+    },
     {
       "day": 2,
       "text": "Kaelan Nachtfluch: Stufe 6 → 5 (2 Special Facilities)."
