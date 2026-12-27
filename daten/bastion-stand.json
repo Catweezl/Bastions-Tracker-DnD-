@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "day": 20,
+  "day": 39,
   "kasseCP": 0,
   "theme": "dark",
   "chars": [
@@ -55,25 +55,25 @@
       "location": "Gartenbereich",
       "jobs": [
         {
-          "id": "69q1g3c",
-          "start": 20,
+          "id": "c2axh02",
+          "start": 30,
           "notified": false,
           "kind": "harvest",
           "order": "Harvest",
           "qty": 1,
-          "end": 30,
+          "end": 40,
           "mix": false,
-          "title": "Basic Poison",
+          "title": "Potion of Healing",
           "dice": "1W4",
           "cooldown": 0,
           "parts": [
             {
-              "title": "Basic Poison",
+              "title": "Potion of Healing",
               "dice": "1W4",
-              "unitCP": 10000
+              "unitCP": 5000
             }
           ],
-          "info": "Einfach · Injury · +1W4 Gift, 1 Min."
+          "info": "Einfach · Gewöhnliche Heilkräuter · 2W4+2 HP"
         }
       ],
       "cooldownUntil": 0,
@@ -89,13 +89,13 @@
       "location": "Gartenbereich",
       "jobs": [
         {
-          "id": "31bxamb",
-          "start": 20,
+          "id": "jstss7r",
+          "start": 30,
           "notified": false,
           "kind": "harvest",
           "order": "Harvest",
           "qty": 1,
-          "end": 30,
+          "end": 40,
           "mix": false,
           "title": "Potion of Healing",
           "dice": "1W4",
@@ -122,78 +122,7 @@
       "owner": "vyrraks",
       "hirelings": "Am & Boss Eisenschlag · Elaynie Fadenglanz",
       "location": "Nebengebäude EG",
-      "jobs": [
-        {
-          "id": "fgebmkh",
-          "start": 20,
-          "notified": false,
-          "kind": "craft",
-          "order": "Craft",
-          "title": "Bolts (20 Stk.)",
-          "qty": 1,
-          "unitCP": 100,
-          "matCP": 50,
-          "paid": true,
-          "end": 21,
-          "hireling": "Elaynie · Woodcarver's Tools"
-        },
-        {
-          "id": "0e7zj3n",
-          "start": 21,
-          "notified": false,
-          "kind": "craft",
-          "order": "Craft",
-          "title": "Arrows (20 Stk.)",
-          "qty": 1,
-          "unitCP": 100,
-          "matCP": 50,
-          "paid": true,
-          "end": 22,
-          "hireling": "Elaynie · Woodcarver's Tools"
-        },
-        {
-          "id": "ytgwzjs",
-          "start": 22,
-          "notified": false,
-          "kind": "craft",
-          "order": "Craft",
-          "title": "Arrows (20 Stk.)",
-          "qty": 1,
-          "unitCP": 100,
-          "matCP": 50,
-          "paid": true,
-          "end": 23,
-          "hireling": "Elaynie · Woodcarver's Tools"
-        },
-        {
-          "id": "ok8ng82",
-          "start": 23,
-          "notified": false,
-          "kind": "craft",
-          "order": "Craft",
-          "title": "Arrows (20 Stk.)",
-          "qty": 1,
-          "unitCP": 100,
-          "matCP": 50,
-          "paid": true,
-          "end": 24,
-          "hireling": "Elaynie · Woodcarver's Tools"
-        },
-        {
-          "id": "20bgfg5",
-          "start": 24,
-          "notified": false,
-          "kind": "craft",
-          "order": "Craft",
-          "title": "Arrows (20 Stk.)",
-          "qty": 1,
-          "unitCP": 100,
-          "matCP": 50,
-          "paid": true,
-          "end": 25,
-          "hireling": "Elaynie · Woodcarver's Tools"
-        }
-      ],
+      "jobs": [],
       "cooldownUntil": 0,
       "notes": ""
     },
@@ -207,16 +136,23 @@
       "location": "Nebengebäude EG",
       "jobs": [
         {
-          "id": "ummbr3u",
-          "start": 20,
+          "id": "1umhwdf",
+          "start": 30,
           "notified": false,
-          "kind": "buy",
+          "kind": "sell",
           "order": "Trade",
-          "title": "Trade Goods",
+          "title": "Verkauf: Trade Goods ×1",
           "qty": 1,
-          "matCP": 50000,
-          "paid": true,
-          "end": 30,
+          "payoutCP": 55000,
+          "items": [
+            {
+              "id": "xa568t9",
+              "name": "Trade Goods",
+              "qty": 1,
+              "unitCP": 50000
+            }
+          ],
+          "end": 40,
           "hireling": "Meister Orlin"
         }
       ],
@@ -225,19 +161,118 @@
     }
   ],
   "charms": {
-    "sanctuary": {
-      "kaelan": 30
-    },
-    "arcane_study": {
-      "kaelan": 30
-    }
+    "sanctuary": {},
+    "arcane_study": {}
   },
   "siegel": {
     "lastUsed": null
   },
-  "lager": [],
+  "lager": [
+    {
+      "id": "gwais4r",
+      "name": "Bolts (20 Stk.)",
+      "qty": 5,
+      "unitCP": 100
+    },
+    {
+      "id": "7r3u8cw",
+      "name": "Basic Poison",
+      "qty": 3,
+      "unitCP": 10000
+    },
+    {
+      "id": "ptbtesj",
+      "name": "Potion of Healing",
+      "qty": 3,
+      "unitCP": 5000
+    }
+  ],
   "lastEvent": null,
   "log": [
+    {
+      "day": 30,
+      "text": "Order (Trade) · Storehouse: Verkauf: Trade Goods ×1 – fertig an Tag 40."
+    },
+    {
+      "day": 30,
+      "text": "Order (Harvest) · Garden 2: Potion of Healing – fertig an Tag 40."
+    },
+    {
+      "day": 30,
+      "text": "Order (Harvest) · Garden 1: Potion of Healing – fertig an Tag 40."
+    },
+    {
+      "day": 30,
+      "text": "Garden 2: Ernte: 1W4 = 3 → 3× Potion of Healing."
+    },
+    {
+      "day": 30,
+      "text": "Garden 1: Ernte: 1W4 = 3 → 3× Basic Poison."
+    },
+    {
+      "day": 30,
+      "text": "Storehouse: Trade Goods eingetroffen: Trade Goods (500 GP)."
+    },
+    {
+      "day": 30,
+      "text": "Workshop: Arrows (20 Stk.) ×1 ins Lager."
+    },
+    {
+      "day": 30,
+      "text": "Workshop: Arrows (20 Stk.) ×1 ins Lager."
+    },
+    {
+      "day": 30,
+      "text": "Workshop: Arrows (20 Stk.) ×1 ins Lager."
+    },
+    {
+      "day": 30,
+      "text": "Workshop: Arrows (20 Stk.) ×1 ins Lager."
+    },
+    {
+      "day": 30,
+      "text": "Workshop: Bolts (20 Stk.) ×1 ins Lager."
+    },
+    {
+      "day": 30,
+      "text": "Arcane Study Charm von Kaelan abgelaufen."
+    },
+    {
+      "day": 30,
+      "text": "Sanctuary Charm von Kaelan abgelaufen."
+    },
+    {
+      "day": 30,
+      "text": "Fertig: Storehouse – Trade Goods. Bereit zum Abschließen."
+    },
+    {
+      "day": 30,
+      "text": "Fertig: Garden 2 – Potion of Healing. Bereit zum Abschließen."
+    },
+    {
+      "day": 30,
+      "text": "Fertig: Garden 1 – Basic Poison. Bereit zum Abschließen."
+    },
+    {
+      "day": 25,
+      "text": "Fertig: Workshop – Arrows (20 Stk.). Bereit zum Abschließen."
+    },
+    {
+      "day": 24,
+      "text": "Fertig: Workshop – Arrows (20 Stk.). Bereit zum Abschließen."
+    },
+    {
+      "day": 23,
+      "text": "Fertig: Workshop – Arrows (20 Stk.). Bereit zum Abschließen."
+    },
+    {
+      "day": 22,
+      "text": "Fertig: Workshop – Arrows (20 Stk.). Bereit zum Abschließen."
+    },
+    {
+      "day": 21,
+      "text": "Fertig: Workshop – Bolts (20 Stk.). Bereit zum Abschließen."
+    },
     {
       "day": 20,
       "text": "Siegelring-Cooldown zurückgesetzt."
