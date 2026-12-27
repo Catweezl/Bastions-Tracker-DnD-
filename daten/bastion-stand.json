@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "day": 42,
+  "day": 56,
   "kasseCP": 13000,
   "theme": "dark",
   "chars": [
@@ -53,30 +53,8 @@
       "owner": "aelar",
       "hirelings": "Gon Grünmoos · Della Ahrenfeld",
       "location": "Gartenbereich",
-      "jobs": [
-        {
-          "id": "ramvxd3",
-          "start": 40,
-          "notified": false,
-          "kind": "harvest",
-          "order": "Harvest",
-          "qty": 1,
-          "end": 50,
-          "mix": false,
-          "title": "Potion of Greater Healing",
-          "dice": "1W2",
-          "cooldown": 10,
-          "parts": [
-            {
-              "title": "Potion of Greater Healing",
-              "dice": "1W2",
-              "unitCP": 0
-            }
-          ],
-          "info": "Mittel · Konzentrierte Meisterwurz · 4W4+4 HP"
-        }
-      ],
-      "cooldownUntil": 0,
+      "jobs": [],
+      "cooldownUntil": 66,
       "notes": ""
     },
     {
@@ -87,30 +65,8 @@
       "owner": "aelar",
       "hirelings": "Gon Grünmoos · Della Ahrenfeld",
       "location": "Gartenbereich",
-      "jobs": [
-        {
-          "id": "aox29f0",
-          "start": 40,
-          "notified": false,
-          "kind": "harvest",
-          "order": "Harvest",
-          "qty": 1,
-          "end": 50,
-          "mix": false,
-          "title": "Potion of Greater Healing",
-          "dice": "1W2",
-          "cooldown": 10,
-          "parts": [
-            {
-              "title": "Potion of Greater Healing",
-              "dice": "1W2",
-              "unitCP": 0
-            }
-          ],
-          "info": "Mittel · Konzentrierte Meisterwurz · 4W4+4 HP"
-        }
-      ],
-      "cooldownUntil": 0,
+      "jobs": [],
+      "cooldownUntil": 66,
       "notes": "Glasdach marode – nur als einfacher Garten nutzbar. Restaurierung → Greenhouse ab Level 9.",
       "upgradeTo": "greenhouse"
     },
@@ -122,36 +78,7 @@
       "owner": "vyrraks",
       "hirelings": "Am & Boss Eisenschlag · Elaynie Fadenglanz",
       "location": "Nebengebäude EG",
-      "jobs": [
-        {
-          "id": "s7gzl0o",
-          "start": 40,
-          "notified": false,
-          "kind": "craft",
-          "order": "Craft",
-          "title": "Blendpfeile (5 Stk.)",
-          "qty": 5,
-          "unitCP": 300,
-          "matCP": 750,
-          "paid": true,
-          "end": 45,
-          "hireling": "Am & Boss · Tinker's Tools"
-        },
-        {
-          "id": "fvwpekf",
-          "start": 45,
-          "notified": false,
-          "kind": "craft",
-          "order": "Craft",
-          "title": "Feuerpfeile (10 Stk.)",
-          "qty": 5,
-          "unitCP": 300,
-          "matCP": 750,
-          "paid": true,
-          "end": 50,
-          "hireling": "Am & Boss · Tinker's Tools"
-        }
-      ],
+      "jobs": [],
       "cooldownUntil": 0,
       "notes": ""
     },
@@ -163,39 +90,94 @@
       "owner": "vyrraks",
       "hirelings": "Meister Orlin (Verwalter)",
       "location": "Nebengebäude EG",
-      "jobs": [
-        {
-          "id": "lu1lcrp",
-          "start": 40,
-          "notified": false,
-          "kind": "buy",
-          "order": "Trade",
-          "title": "Trade Goods",
-          "qty": 1,
-          "matCP": 50000,
-          "paid": true,
-          "end": 50,
-          "hireling": "Meister Orlin"
-        }
-      ],
+      "jobs": [],
       "cooldownUntil": 0,
       "notes": ""
     }
   ],
   "charms": {
-    "sanctuary": {
-      "kaelan": 50
-    },
-    "arcane_study": {
-      "kaelan": 50
-    }
+    "sanctuary": {},
+    "arcane_study": {}
   },
   "siegel": {
     "lastUsed": 40
   },
-  "lager": [],
+  "lager": [
+    {
+      "id": "zkfej54",
+      "name": "Potion of Greater Healing",
+      "qty": 4,
+      "unitCP": 0
+    },
+    {
+      "id": "hvrr60l",
+      "name": "Blendpfeile (5 Stk.)",
+      "qty": 5,
+      "unitCP": 300
+    },
+    {
+      "id": "xw8av8f",
+      "name": "Feuerpfeile (10 Stk.)",
+      "qty": 5,
+      "unitCP": 300
+    },
+    {
+      "id": "oxxqkm7",
+      "name": "Trade Goods",
+      "qty": 1,
+      "unitCP": 50000
+    }
+  ],
   "lastEvent": null,
   "log": [
+    {
+      "day": 56,
+      "text": "Storehouse: Trade Goods eingetroffen: Trade Goods (500 GP)."
+    },
+    {
+      "day": 56,
+      "text": "Workshop: Feuerpfeile (10 Stk.) ×5 ins Lager."
+    },
+    {
+      "day": 56,
+      "text": "Workshop: Blendpfeile (5 Stk.) ×5 ins Lager."
+    },
+    {
+      "day": 56,
+      "text": "Garden 2: Ernte: 1W2 = 2 → 2× Potion of Greater Healing · Abklingzeit bis Tag 66."
+    },
+    {
+      "day": 56,
+      "text": "Garden 1: Ernte: 1W2 = 2 → 2× Potion of Greater Healing · Abklingzeit bis Tag 66."
+    },
+    {
+      "day": 50,
+      "text": "Arcane Study Charm von Kaelan abgelaufen."
+    },
+    {
+      "day": 50,
+      "text": "Sanctuary Charm von Kaelan abgelaufen."
+    },
+    {
+      "day": 50,
+      "text": "Fertig: Storehouse – Trade Goods. Bereit zum Abschließen."
+    },
+    {
+      "day": 50,
+      "text": "Fertig: Workshop – Feuerpfeile (10 Stk.). Bereit zum Abschließen."
+    },
+    {
+      "day": 50,
+      "text": "Fertig: Garden 2 – Potion of Greater Healing. Bereit zum Abschließen."
+    },
+    {
+      "day": 50,
+      "text": "Fertig: Garden 1 – Potion of Greater Healing. Bereit zum Abschließen."
+    },
+    {
+      "day": 45,
+      "text": "Fertig: Workshop – Blendpfeile (5 Stk.). Bereit zum Abschließen."
+    },
     {
       "day": 40,
       "text": "Kasse +80 GP."
