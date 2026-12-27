@@ -1,7 +1,7 @@
 {
   "version": 1,
   "day": 40,
-  "kasseCP": 5000,
+  "kasseCP": 13000,
   "theme": "dark",
   "chars": [
     {
@@ -196,6 +196,10 @@
   "lager": [],
   "lastEvent": null,
   "log": [
+    {
+      "day": 40,
+      "text": "Kasse +80 GP."
+    },
     {
       "day": 40,
       "text": "Arcane Study Charm für Kaelan (bis Tag 50)."
