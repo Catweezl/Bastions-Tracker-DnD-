@@ -240,6 +240,10 @@
   "log": [
     {
       "day": 20,
+      "text": "Siegelring-Cooldown zurückgesetzt."
+    },
+    {
+      "day": 20,
       "text": "Arcane Study Charm für Kaelan (bis Tag 30)."
     },
     {
