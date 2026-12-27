@@ -225,8 +225,12 @@
     }
   ],
   "charms": {
-    "sanctuary": {},
-    "arcane_study": {}
+    "sanctuary": {
+      "kaelan": 30
+    },
+    "arcane_study": {
+      "kaelan": 30
+    }
   },
   "siegel": {
     "lastUsed": null
@@ -234,6 +238,14 @@
   "lager": [],
   "lastEvent": null,
   "log": [
+    {
+      "day": 20,
+      "text": "Arcane Study Charm für Kaelan (bis Tag 30)."
+    },
+    {
+      "day": 20,
+      "text": "Sanctuary Charm für Kaelan (bis Tag 30)."
+    },
     {
       "day": 20,
       "text": "Order (Trade) · Storehouse: Trade Goods – fertig an Tag 30, Kosten 500 GP."
